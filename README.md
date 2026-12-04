@@ -82,6 +82,10 @@ Model performance was compared using:
 
 Detailed results are available in the `reports/` folder.
 
+## 📸 Application Preview
+
+![SMS Spam Detector](screenshots/sms_spam_detector.png)
+
 ## 💻 Application Features
 - User-friendly interface
 - SMS message input
