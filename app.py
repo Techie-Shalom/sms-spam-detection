@@ -23,6 +23,7 @@ tfidf = joblib.load("data/tfidf_vectorizer.pkl")
 
 # Initialize text-processing tools
 nltk.download('stopwords', quiet=True)
+nltk.download('punkt_tab', quiet=True)
 stop_words = set(stopwords.words('english'))
 stemmer = PorterStemmer()
 
