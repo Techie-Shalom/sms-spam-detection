@@ -22,6 +22,7 @@ model = joblib.load("data/spam_model.pkl")
 tfidf = joblib.load("data/tfidf_vectorizer.pkl")
 
 # Initialize text-processing tools
+nltk.download('stopwords', quiet=True)
 stop_words = set(stopwords.words('english'))
 stemmer = PorterStemmer()
 
